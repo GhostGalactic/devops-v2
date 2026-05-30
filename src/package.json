@@ -1,0 +1,21 @@
+{
+  "name": "devops-v2",
+  "version": "1.0.0",
+  "description": "DevOps infrastructure project - SO2",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node src/test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "webdav": "^5.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
